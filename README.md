@@ -21,8 +21,6 @@ This repository contains the reproducible `R` and `Rcpp` implementation, Monte C
 │   ├── 04_real_bladder_mars.R            # Bladder cancer array-CGH analysis and residual diagnostics (Section 4.4, Figure 2)
 │   └── 04b_cgh_sensitivity.R             # Sensitivity to AR(1) correlation and state-dependent dispersion (Section 4.5, Table 7)
 ├── results_paper/                        # Generated CSV tables and PDF figures
-├── paper_draft.tex                       # Main LaTeX manuscript
-├── paper_refs.bib                        # BibTeX bibliography
 └── README.md
 ```
 
