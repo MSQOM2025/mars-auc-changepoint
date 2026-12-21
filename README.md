@@ -29,7 +29,6 @@ This repository contains the reproducible `R` and `Rcpp` implementation, Monte C
 - **R:** Version `4.4.0` or higher.
 - **C++ Build Tools:** `Rtools` (Windows), Xcode Command Line Tools (macOS), or `g++` (Linux) for compiling `Rcpp` functions.
 - **R Packages:** `Rcpp`, `matrixStats`, `not`, and `ecp` (checked and installed automatically by `codes_paper/00_mars_auc_core.R` if missing).
-- **LaTeX (optional, for compiling the manuscript):** `pdflatex` and `bibtex`.
 
 ## Reproducibility Design
 
